@@ -2,7 +2,7 @@
 
 |Name|NetID|
 | - |-|
-|John Draikiwicz|jwd296| 
+|John Draikiwicz|jwd94| 
 |Rohan Ranjan|rgr88|
 
 <br>
