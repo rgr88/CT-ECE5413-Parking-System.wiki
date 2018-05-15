@@ -5,6 +5,11 @@ The parking system can be broken up into two main sections. For ease of keeping 
 <br>
 
 ### Data Acquisition - Parking space based system - Pi + Arduino system
+
+<br>
+
+![](https://github.com/rgr88/CT-ECE5413-Parking-System/blob/master/Misc/Data%20Acquisition.png)
+
 In order to check whether or not a parking spot has been filled, we use Ultrasonic Sensors to detect for vehicles. The sensors emit ultrasonic waves at frequencies of up to 40000 Hz which then bounce back from objects to a receiver. Distances can be calculated based on the speed of the waves and the time taken for the waves to be received. Using this logic, we can accurately check if a vehicle is parked in a spot or not. 
 
 An Arduino microcontroller controls the sensors in real time. Each sensor is hooked up to a digital pin on the Arduino. The Arduino then constantly polls data from the sensors in order to check the parking spot availability in real time. 
