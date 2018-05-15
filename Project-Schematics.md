@@ -1,5 +1,15 @@
 ## Project Schematics
 
+### Data Acquisition
+![](https://github.com/rgr88/CT-ECE5413-Parking-System/blob/master/Misc/Data%20Acquisition%20Circuit.png)
+
+<br>
+
+### Data Relay and Display
+![](https://github.com/rgr88/CT-ECE5413-Parking-System/blob/master/Misc/Data%20Display%20Circuit.png)
+
+<br>
+
 ## Pinouts for Reference
 
 ### Arduino Uno Pinout
