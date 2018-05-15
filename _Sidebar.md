@@ -16,4 +16,4 @@
 
 ### [Code](https://github.com/rgr88/CT-ECE5413-Parking-System/wiki/Code)
 
-###[Demo](https://github.com/rgr88/CT-ECE5413-Parking-System/wiki/Demo)
+### [Demo](https://github.com/rgr88/CT-ECE5413-Parking-System/wiki/Demo)
