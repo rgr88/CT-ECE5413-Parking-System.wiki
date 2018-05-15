@@ -23,6 +23,9 @@ These values are then transmitted over a serial connection to a Raspberry Pi. Th
 <br>
 
 ### Data Relay and Display - Central Control System - Huzzah + Arduino system
+
+<br> 
+
 ![](https://github.com/rgr88/CT-ECE5413-Parking-System/blob/master/Misc/Data%20Display.png)
 On the other side of the system, we use an Adafruit Huzzah Feather microcontroller in order to control multiple aspects of the system. The Huzzah is a WiFi enabled microcontroller that speaks directly with the Samsung Cloud to retrieve data. Once the data is received from the server regarding the parking space availability, we use an OLED screen to display the actual availability of the spots in real time. 
 
